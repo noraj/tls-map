@@ -7,7 +7,7 @@ require 'digest'
 module TLSmap
   # Offline version of {App}
   class CLI < App
-    INTEGRITY = 'a57a4a627612fa2498cae32c70fb8288f60517f640fb2552b76deff884880d3c' # sha2-256
+    INTEGRITY = 'a906b83b2947093404a7ab4077c746cbe89ec008df5f2cbfd74ba4b0645791b2' # sha2-256
 
     # Load and parse data from marshalized hash (`data/mapping.marshal`).
     # It must match the integrity check for security purpose.

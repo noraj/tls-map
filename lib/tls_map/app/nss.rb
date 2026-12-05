@@ -8,7 +8,7 @@ module TLSmap
   class App
     # Timeout https://hg.mozilla.org/projects/nss/raw-file/tip/lib/ssl/sslproto.h
     # so use github RO mirror instead.
-    NSS_URL = 'https://raw.githubusercontent.com/nss-dev/nss/master/lib/ssl/sslproto.h'
+    NSS_URL = 'https://raw.githubusercontent.com/mozilla/nss/refs/heads/master/lib/ssl/sslproto.h'
 
     def parse_nss
       File.read(@nss_file.path).scan(/(TLS_[a-zA-Z0-9_]+)\s+0x([[:xdigit:]]{4})/) do |alg|

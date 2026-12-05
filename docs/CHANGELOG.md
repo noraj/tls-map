@@ -4,9 +4,18 @@ All notable changes to this project will be documented in this file.
 
 The format is partially following [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), except that the changes are grouped by meaningfulness type (features, updates, chores) and not by change type (added, changed, deprecated, removed, fixed, security). Instead, change types are added as prefixed label + special breaking change label.
 
-Starting from version 3.3.0, this project will adheres to [Break Versioning](https://www.taoensso.com/break-versioning). Until then, no standard was enforced.
+Starting from version 3.3.0, this project will adhere to [Break Versioning](https://www.taoensso.com/break-versioning). Until then, no standard was enforced.
 
 ## [unreleased]
+
+### Updates
+
+- **Fixed** NSS upstream URL
+
+### Chores
+
+- **Changed** Dependencies update
+- **Changed** Data update
 
 ## [3.4.0](https://github.com/noraj/tls-map/releases/tag/v3.4.0) - 2026-10-14
 
@@ -16,14 +25,14 @@ Starting from version 3.3.0, this project will adheres to [Break Versioning](htt
 - **Breaking change** - **Fixed** Extended mode in the `search` command incorrectly mapping CipherSuite.info technologies and vulnerabilities [#235](https://github.com/noraj/tls-map/issues/235)
   - To implement the correct behavior, `TLSmap::App:Extended::DICO` structure hash changed to use `:display` and `:model` values.
   - Everything part of the code related to "tech" has been updated to use a patched index now concatenating the algorithm type in addition to the algorithm name. Example of method impacted: `@tech`, `parse_tech`, `find_vuln` or `translate_acronym`.
-- **Changed** `TLSmap::App:Extended::parse_vuln` to also include the vulnerability name. This allow displaying it on the CLI and enhance the readability of the extended mode.
+- **Changed** `TLSmap::App:Extended::parse_vuln` to also include the vulnerability name. This allows displaying it on the CLI and enhance the readability of the extended mode.
 
 ### Chores
 
 - **Changed** Dependencies update
 - **Changed** Data update
 - **Added** `json` to the list of runtime dependency even if it's a default gem to add version constrain
-- **Breaking change** - **Removed** `Utils.json_load_file` since haiti no longer supports Ruby < 3.3 and this wrapper was to bring compatibility to Ruby 2.X. As for json, 3.x need to be splatted but 2.x supports it too so no need for rescue either.
+- **Breaking change** - **Removed** `Utils.json_load_file` since tls-map no longer supports Ruby < 3.3 and this wrapper was to bring compatibility to Ruby 2.X. As for json, 3.x need to be splatted but 2.x supports it too so no need for rescue either.
 - **Removed** fixes in Gemfile that are no longer required
 - **Added** new debugging gems in Gemfile
 

@@ -560,6 +560,20 @@
     "nss": null
   },
   {
+    "codepoint": "0072",
+    "iana": "TLS_BELT_CHE256_BELT_HASH",
+    "openssl": null,
+    "gnutls": null,
+    "nss": null
+  },
+  {
+    "codepoint": "0073",
+    "iana": "TLS_BASH_PRG_AE2561_BASH256",
+    "openssl": null,
+    "gnutls": null,
+    "nss": null
+  },
+  {
     "codepoint": "0084",
     "iana": "TLS_RSA_WITH_CAMELLIA_256_CBC_SHA",
     "openssl": "CAMELLIA256-SHA",
